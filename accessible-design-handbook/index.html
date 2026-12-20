@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>『アクセシブルデザイン・ハンドブック』を読める図書館</title>
+<meta name="description" content="『アクセシブルデザイン・ハンドブック 年齢・障害の有無・利用環境を問わず、あらゆるユーザーを取りこぼさないデザインの手引き』を所蔵している全国の図書館の一覧です。毎週更新。">
+<link rel="canonical" href="https://magi1125.github.io/libraries/accessible-design-handbook/">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>%F0%9F%93%9A</text></svg>">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://magi1125.github.io/libraries/accessible-design-handbook/">
+<meta property="og:title" content="『アクセシブルデザイン・ハンドブック』を読める図書館">
+<meta property="og:description" content="『アクセシブルデザイン・ハンドブック 年齢・障害の有無・利用環境を問わず、あらゆるユーザーを取りこぼさないデザインの手引き』を所蔵している全国の図書館の一覧です。毎週更新。">
+<meta property="og:image" content="https://magi1125.github.io/libraries/accessible-design-handbook/ogp.png">
+<meta property="og:image:alt" content="『アクセシブルデザイン・ハンドブック』の書影と、全国の公共図書館・大学図書館の所蔵一覧という文字">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:site_name" content="アクセシビリティ関連本を読める図書館">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://magi1125.github.io/libraries/accessible-design-handbook/ogp.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "WebPage",
+ "name": "『アクセシブルデザイン・ハンドブック』を読める図書館",
+ "description": "『アクセシブルデザイン・ハンドブック 年齢・障害の有無・利用環境を問わず、あらゆるユーザーを取りこぼさないデザインの手引き』を所蔵している全国の図書館の一覧です。毎週更新。",
+ "url": "https://magi1125.github.io/libraries/accessible-design-handbook/",
+ "inLanguage": "ja",
+ "dateModified": "2026-12-21",
+ "about": {
+  "@type": "Book",
+  "name": "アクセシブルデザイン・ハンドブック 年齢・障害の有無・利用環境を問わず、あらゆるユーザーを取りこぼさないデザインの手引き",
+  "isbn": "9784802513883",
+  "inLanguage": "ja",
+  "datePublished": "2026-11-18",
+  "author": [{"@type": "Person", "name": "アイリーン・ペレイラ"}],
+  "contributor": [{"@type": "Person", "name": "百合田香織（訳）"}, {"@type": "Person", "name": "伊原力也（日本語版解説）"}],
+  "publisher": {"@type": "Organization", "name": "ビー・エヌ・エヌ"},
+  "url": "https://bnn.co.jp/products/9784802513883"
+ }
+}
+</script>
+<style>
+:root{
+  --paper:#FAFAF6; --surface:#FFFFFF; --sunk:#F0F1E7;
+  --ink:#222312; --ink-2:#4D4D40; --ink-3:#4C4D3B;
+  --line:#6C6D59; --line-2:#848576;
+  --accent:#4F4F01; --accent-soft:#EDEFD8;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --paper:#16170F; --surface:#212118; --sunk:#1B1C14;
+    --ink:#E8E9DD; --ink-2:#BABCAA; --ink-3:#BABCA6;
+    --line:#919382; --line-2:#78796D;
+    --accent:#BCBF68; --accent-soft:#2B2C19;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#16170F; --surface:#212118; --sunk:#1B1C14;
+  --ink:#E8E9DD; --ink-2:#BABCAA; --ink-3:#BABCA6;
+  --line:#919382; --line-2:#78796D;
+  --accent:#BCBF68; --accent-soft:#2B2C19;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:sans-serif;
+  font-size:1rem;line-height:1.8;-webkit-font-smoothing:antialiased}
+.vh{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;
+  clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:-9999px;top:0;z-index:20;
+  background:var(--accent);color:var(--paper);padding:.6rem 1rem;
+  border-radius:0 0 6px 0}
+.skip:focus{left:0}
+a{color:var(--accent);text-underline-offset:.2em}
+a:focus-visible{
+  outline:3px solid var(--accent);outline-offset:2px;border-radius:3px}
+.wrap{max-width:56rem;margin:0 auto;padding:0 1.25rem 5rem}
+.home{margin:2rem 0 0}
+header{padding:1.5rem 0 1rem}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 11rem;
+  gap:1.5rem 2.5rem;align-items:start}
+/* 狭い画面では書影を先に見せる。読み上げの順（見出し→本文→書影）は   DOMのままで、見た目の並びだけ order で入れ替える */
+@media (max-width:34rem){
+  h1{font-size:1.6rem}
+  .hero{grid-template-columns:1fr}
+  .cover{order:-1;max-width:9rem;justify-self:center} }
+.cover{width:100%;height:auto;border:1px solid var(--line);border-radius:4px}
+h1{font-size:2.2rem;line-height:1.5;margin:0 0 1rem}
+.lede{color:var(--ink-2);margin:0;max-width:40em}
+h2{font-size:1.25rem;margin:3rem 0 .6rem}
+.prefs{margin:1.2rem 0 0;border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:9.5rem minmax(0,1fr);
+  gap:.2rem 1rem;padding:.7rem 0;border-bottom:1px solid var(--line-2);
+  align-items:baseline}
+@media (max-width:34rem){ .row{grid-template-columns:1fr} }
+.row h3{font-size:1rem;font-weight:700;margin:0;scroll-margin-top:1rem}
+.libs{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap}
+.libs li{font-size:1rem;line-height:2.1}
+.libs li:not(:last-child)::after{content:"／";color:var(--ink-2);padding:0 .5rem}
+/* 区切りの「／」は見た目のためのものなので読み上げには渡さない。   代替テキスト構文に未対応のブラウザではこの1行が無視され、   上の指定が残るので区切り自体は消えない */
+.libs li:not(:last-child)::after{content:"／" / ""}
+.none{margin:0;font-size:1rem;color:var(--ink)}
+.state{color:var(--ink-2);white-space:nowrap}
+.box{background:var(--accent-soft);border:1px solid var(--line);border-radius:10px;
+  padding:1.3rem 1.5rem;margin:2rem 0}
+.box h2{margin:0 0 .7rem;border:0;padding:0;font-size:1.1rem}
+.box p{margin:0 0 .8rem}
+.box p:last-child{margin-bottom:0}
+.cite{background:var(--surface);border:1px solid var(--line);border-radius:8px;
+  padding:1rem 1.2rem;margin:0 0 .8rem;font-size:1rem;line-height:1.9}
+.cite > div{display:grid;grid-template-columns:5.5rem minmax(0,1fr);gap:0 1rem}
+@media (max-width:34rem){ .cite > div{grid-template-columns:1fr;gap:0}
+  .cite dt{margin-top:.4rem} }
+.cite dt{color:var(--ink-2)}
+.cite dd{margin:0}
+.note{color:var(--ink-2);font-size:1rem}
+footer{margin-top:1rem;
+  color:var(--ink-3);font-size:1rem}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div lang="ja">
+<a class="skip" href="#list">図書館一覧へ移動</a>
+<div class="wrap">
+<p class="home"><a href="https://magi1125.github.io/libraries/">アクセシビリティ関連本を読める図書館</a></p>
+<header>
+<div class="hero">
+<div>
+<h1>『アクセシブルデザイン・ハンドブック』を読める図書館</h1>
+<p class="lede"><a href="https://bnn.co.jp/products/9784802513883">『アクセシブルデザイン・ハンドブック 年齢・障害の有無・利用環境を問わず、あらゆるユーザーを取りこぼさないデザインの手引き』</a>（著：アイリーン・ペレイラ、共著：百合田香織（訳）・伊原力也（日本語版解説）、ビー・エヌ・エヌ）を所蔵している図書館の一覧です。2026年12月21日時点で全国134館。毎週月曜に全国の図書館を照会し直して更新しています。</p>
+</div>
+<img class="cover" src="cover.jpg" width="660" height="938"
+ alt="アクセシブルデザイン・ハンドブックの書影">
+</div>
+</header>
+
+<div class="box">
+<h2>所蔵していない図書館には、リクエストできます</h2>
+<p>多くの公共図書館は、所蔵していない本の購入希望を受け付けています。呼び方は図書館によって「リクエスト」「購入希望」「予約」と違うので、図書館のサイトでこのいずれかを探してみてください。図書館のサイトは<a href="https://calil.jp/library/">カーリルの図書館マップ</a>から探せます。利用カードを持つ在住・在勤・在学の方が対象になるのが一般的です。申し込みには次の書誌情報をお使いください。</p>
+<dl class="cite" id="cite">
+<div><dt>書名</dt><dd>アクセシブルデザイン・ハンドブック 年齢・障害の有無・利用環境を問わず、あらゆるユーザーを取りこぼさないデザインの手引き</dd></div>
+<div><dt>著者</dt><dd>アイリーン・ペレイラ</dd></div>
+<div><dt>共著</dt><dd>百合田香織（訳）、伊原力也（日本語版解説）</dd></div>
+<div><dt>出版社</dt><dd>ビー・エヌ・エヌ</dd></div>
+<div><dt>ISBN</dt><dd>978-4-8025-1388-3</dd></div>
+<div><dt>刊行</dt><dd>2026年11月18日</dd></div>
+<div><dt>本体価格</dt><dd>2,600円＋税</dd></div>
+</dl>
+</div>
+
+<main id="list">
+<h2>都道府県別の所蔵館</h2>
+<div class="prefs">
+<div class="row"><h3 id="hokkaido"><a href="https://calil.jp/library/hokkaido/">北海道の図書館</a></h3><ul class="libs"><li><a href="https://library.fun.ac.jp/?direct_key=BB00276797&amp;action=pages_view_main&amp;active_action=v3search_view_main_init&amp;direct_target=catdbl&amp;block_id=440">公立はこだて未来大学情報ライブラリー</a></li><li><a href="https://opac-t.time.u-tokai.ac.jp/iwjs0018opc/catdbl.do?pkey=BB00664334">東海大学付属図書館札幌図書館</a></li><li><a href="https://library.sgu.ac.jp/mylimedio/search/search.do?target=local&amp;mode=comp&amp;ncid=BD21779017">札幌学院大学 図書館</a></li></ul></div><div class="row"><h3 id="aomori"><a href="https://calil.jp/library/aomori/">青森県の図書館</a></h3><p class="none">所蔵はまだありません</p></div><div class="row"><h3 id="iwate"><a href="https://calil.jp/library/iwate/">岩手県の図書館</a></h3><p class="none">所蔵はまだありません</p></div><div class="row"><h3 id="miyagi"><a href="https://calil.jp/library/miyagi/">宮城県の図書館</a></h3><ul class="libs"><li><a href="https://opac002.libcloud.jp/shio-tosyokan/item-details?id=420407">塩竈市民図書館</a></li><li><a href="https://tfulibinfo.tfu.ac.jp/opac/opac_link/bibid/2000627011">東北福祉大学図書館</a></li></ul></div><div class="row"><h3 id="akita"><a href="https://calil.jp/library/akita/">秋田県の図書館</a></h3><ul class="libs"><li><a href="https://www.apl.pref.akita.jp/licsxp-opac/WOpacTifTilListToTifTilDetailAction.do?tilcod=1009921292289">秋田県立図書館</a></li></ul></div><div class="row"><h3 id="yamagata"><a href="https://calil.jp/library/yamagata/">山形県の図書館</a></h3><ul class="libs"><li><a href="https://tendo-lib.tmcss.jp/WebOpac/webopac/searchdetail.do?biblioid=10181187#v2">天童市立図書館</a></li><li><a href="https://opac.lib.pref.yamagata.jp/winj/opac/switch-detail-iccap.do?bibid=1120794548">山形県立図書館</a></li><li><a href="https://higashine-lib.tmcss.jp/WebOpac/webopac/searchdetail.do?biblioid=10195857#v2">東根市図書館</a></li><li><a href="https://ilisod009.apsel.jp/yone-library/item-details?id=1020067">市立米沢図書館</a></li><li><a href="https://sakata-lib.tmcss.jp/WebOpac/webopac/searchdetail.do?biblioid=564646#v2">酒田市立中央図書館</a></li></ul></div><div class="row"><h3 id="fukushima"><a href="https://calil.jp/library/fukushima/">福島県の図書館</a></h3><ul class="libs"><li><a href="https://library.city.iwaki.fukushima.jp/opac/books/2222181">いわき市立いわき総合図書館</a></li></ul></div><div class="row"><h3 id="ibaraki"><a href="https://calil.jp/library/ibaraki/">茨城県の図書館</a></h3><ul class="libs"><li><a href="https://ilisod010.apsel.jp/lib-city-tsukuba/item-details?id=3009580">つくば市立中央図書館</a></li><li><a href="https://www.toride-toshokan.jp/TOSHOW/asp/WwShousaiKen.aspx?FCode=2369121">取手市立取手図書館</a></li><li><a href="https://www2.library-mito.jp/WebOpac/webopac/searchdetail.do?biblioid=1844114#v2">水戸市立内原図書館</a></li></ul></div><div class="row"><h3 id="tochigi"><a href="https://calil.jp/library/tochigi/">栃木県の図書館</a></h3><ul class="libs"><li><a href="https://www.iw.licsre-saas.jp/takanezawa/webopac/searchdetail.do?biblioid=10548301#v2">高根沢町図書館</a></li><li><a href="https://opac.lib-utsunomiya.jp/winj/opac/switch-detail-iccap.do?bibid=1120175782">宇都宮市立南図書館</a></li><li><a href="https://library.city.oyama.tochigi.jp/opw/OPW/OPWSRCHTYPE.CSP?DB=LIB&amp;FROMFLG=1&amp;BID=B12830683">小山市立中央図書館</a></li></ul></div><div class="row"><h3 id="gunma"><a href="https://calil.jp/library/gunma/">群馬県の図書館</a></h3><ul class="libs"><li><a href="https://opac.city.takasaki.gunma.jp/opw/OPW/OPWSRCHTYPE.CSP?DB=LIB&amp;FROMFLG=1&amp;BID=B13062101">高崎市立中央図書館</a></li><li><a href="https://library-takasaki-u.opac.jp/opac/ncid_search?ncid=BD21779017">高崎健康福祉大学 図書館</a></li></ul></div><div class="row"><h3 id="saitama"><a href="https://calil.jp/library/saitama/">埼玉県の図書館</a></h3><ul class="libs"><li><a href="https://www.lib.city.saitama.jp/bookdetail?ctg=1&amp;num=3594749">さいたま市立桜図書館</a></li><li><a href="https://www.lib.misato.saitama.jp/bookdetail?ctg=1&amp;num=3102326">三郷市彦成地区文化センター図書室</a></li><li><a href="https://www.lics-saas.nexs-service.jp/kitamoto/webopac/searchdetail.do?biblioid=408220#v2">北本市立中央図書館</a></li><li><a href="https://ilisod010.apsel.jp/sakado/item-details?id=2766018">坂戸市立中央図書館</a></li><li><a href="https://www.lics-saas.nexs-service.jp/fujimi/webopac/searchdetail.do?biblioid=2725835#v2">富士見市立中央図書館鶴瀬西分館</a></li><li><a href="https://www.im.licsre-saas.jp/shiki/webopac/searchdetail.do?biblioid=10828894#v2">志木市立柳瀬川図書館</a></li><li><a href="https://library.toda.saitama.jp/opw/OPW/OPWSRCHTYPE.CSP?DB=LIB&amp;FROMFLG=1&amp;BID=B13473755">戸田市立図書館上戸田分館</a></li><li><a href="https://www.lib.niiza.saitama.jp/bookdetail?ctg=1&amp;num=2936978">新座市立中央図書館</a></li></ul></div><div class="row"><h3 id="chiba"><a href="https://calil.jp/library/chiba/">千葉県の図書館</a></h3><ul class="libs"><li><a href="https://www.library-city-nagareyama.jp/opw/OPW/OPWSRCHTYPE.CSP?DB=LIB&amp;FROMFLG=1&amp;BID=B17550829&amp;PID2=OPWSRCH1">サンコー南流山（流山市）</a></li><li><a href="https://www.library.city.narita.lg.jp/opw/OPW/OPWSRCHTYPE.CSP?DB=LIB&amp;FROMFLG=1&amp;BID=B13863693">成田市立図書館</a></li><li><a href="https://tosho.city.kashiwa.lg.jp/opw/OPW/OPWSRCHTYPE.CSP?DB=LIB&amp;FROMFLG=1&amp;BID=B13308815">柏市立図書館</a></li><li><a href="https://www.narashino-lib.jp/toshow/asp/WwShousaiKen.aspx?FCode=2996105&amp;MODE=txtdetail">習志野市立中央図書館</a></li></ul></div><div class="row"><h3 id="tokyo"><a href="https://calil.jp/library/tokyo/">東京都の図書館</a></h3><ul class="libs"><li><a href="https://libweb.city.setagaya.tokyo.jp/bookdetail?ctg=1&amp;num=6843236">世田谷区立代田図書館</a></li><li><a href="https://www.kn.licsre-saas.jp/tokyo-nakano/webopac/searchdetail.do?biblioid=3105224#v2">中野区立野方図書館</a></li><li><a href="https://opc.library.chiyoda.tokyo.jp/winj/opac/switch-detail-iccap.do?bibid=1140720655">千代田区立千代田図書館</a></li><li><a href="https://opc.library.chiyoda.tokyo.jp/winj/opac/switch-detail-iccap.do?bibid=1140720655">千代田区立日比谷図書文化館</a></li><li><a href="https://www.shinagawa-lib.jp/opw/OPW/OPWSRCHTYPE.CSP?DB=LIB&amp;FROMFLG=1&amp;BID=B13229179">品川区立ゆたか図書館</a></li><li><a href="https://www.shinagawa-lib.jp/opw/OPW/OPWSRCHTYPE.CSP?DB=LIB&amp;FROMFLG=1&amp;BID=B13229179">品川区立五反田図書館</a></li><li><a href="https://www.shinagawa-lib.jp/opw/OPW/OPWSRCHTYPE.CSP?DB=LIB&amp;FROMFLG=1&amp;BID=B13229179">品川区立八潮図書館</a></li><li><a href="https://www.shinagawa-lib.jp/opw/OPW/OPWSRCHTYPE.CSP?DB=LIB&amp;FROMFLG=1&amp;BID=B13229179">品川区立南大井図書館</a></li><li><a href="https://www.shinagawa-lib.jp/opw/OPW/OPWSRCHTYPE.CSP?DB=LIB&amp;FROMFLG=1&amp;BID=B13229179">品川区立大崎図書館</a></li><li><a href="https://www.shinagawa-lib.jp/opw/OPW/OPWSRCHTYPE.CSP?DB=LIB&amp;FROMFLG=1&amp;BID=B13229179">品川区立源氏前図書館</a></li><li><a href="https://www.shinagawa-lib.jp/opw/OPW/OPWSRCHTYPE.CSP?DB=LIB&amp;FROMFLG=1&amp;BID=B13229179">品川区立荏原図書館</a></li><li><a href="https://www.library.koganei.tokyo.jp/opw/OPW/OPWSRCHTYPE.CSP?DB=LIB&amp;FROMFLG=1&amp;BID=B13103023&amp;PID2=OPWSRCH1">小金井市立図書館貫井北分室</a></li><li><a href="https://www.lib.city.bunkyo.tokyo.jp/opw/OPW/OPWSRCHTYPE.CSP?DB=LIB&amp;FROMFLG=1&amp;BID=B17745365">文京区立真砂中央図書館</a></li><li><a href="https://opc.library.shinjuku.tokyo.jp/winj/opac/switch-detail-iccap.do?bibid=1160138293">新宿区立下落合図書館</a></li><li><a href="https://opc.library.shinjuku.tokyo.jp/winj/opac/switch-detail-iccap.do?bibid=1160138293">新宿区立四谷図書館</a></li><li><a href="https://opc.library.shinjuku.tokyo.jp/winj/opac/switch-detail-iccap.do?bibid=1160138293">新宿区立大久保図書館</a></li><li><a href="https://opc.library.shinjuku.tokyo.jp/winj/opac/switch-detail-iccap.do?bibid=1160138293">新宿区立西落合図書館</a></li><li><a href="https://opc.library.shinjuku.tokyo.jp/winj/opac/switch-detail-iccap.do?bibid=1160138293">新宿区立角筈図書館</a></li><li><a href="https://www.lib.city.higashikurume.lg.jp/licsxp-opac/WOpacTifTilListToTifTilDetailAction.do?tilcod=1009911243648">東久留米市立中央図書館</a></li><li><a href="https://www.lib.city.higashimurayama.tokyo.jp/opw/OPW/OPWSRCHTYPE.CSP?DB=LIB&amp;FROMFLG=1&amp;BID=B13338766">東村山市立秋津図書館</a></li><li><a href="https://www.lib.city.itabashi.tokyo.jp/licsxp-opac/WOpacTifTilListToTifTilDetailAction.do?tilcod=1000050902600">板橋区立氷川図書館</a></li><li><a href="https://www.lib.city.itabashi.tokyo.jp/licsxp-opac/WOpacTifTilListToTifTilDetailAction.do?tilcod=1000050902600">板橋区立蓮根図書館</a></li><li><a href="https://www.lib.city.itabashi.tokyo.jp/licsxp-opac/WOpacTifTilListToTifTilDetailAction.do?tilcod=1000050902600">板橋区立西台図書館</a></li><li><a href="https://www.library.city.edogawa.tokyo.jp/toshow/asp/WwShousaiKen.aspx?FCode=3047357">江戸川区立中央図書館</a></li><li><a href="https://www.lib-shibuya.tokyo.jp/winj/opac/switch-detail-iccap.do?bibid=1103784231">渋谷区立こもれび大和田図書館</a></li><li><a href="https://www.lib-shibuya.tokyo.jp/winj/opac/switch-detail-iccap.do?bibid=1103784231">渋谷区立中央図書館</a></li><li><a href="https://www.lib-shibuya.tokyo.jp/winj/opac/switch-detail-iccap.do?bibid=1103784231">渋谷区立本町図書館</a></li><li><a href="https://catalog.library.metro.tokyo.lg.jp/winj/opac/switch-detail.do;jsessionid=789B4781795B0E56DAE5CF1B7DA1A096?idx=0">東京都立中央図書館</a><span class="state">（館内のみ）</span></li><li><a href="https://www.lib.city.minato.tokyo.jp/licsxp-opac/WOpacTifTilListToTifTilDetailAction.do?tilcod=1000002556199">港区立麻布図書館</a></li><li><a href="https://opac901.libcloud.jp/komae_library/item-details?id=556391">狛江市立中央図書館（臨時窓口）</a></li><li><a href="https://www.meguro-library.jp/opw/OPW/OPWSRCHTYPE.CSP?DB=LIB&amp;FROMFLG=1&amp;BID=B13842200">目黒区立八雲中央図書館</a></li><li><a href="https://www.library.tachikawa.tokyo.jp/bookdetail?ctg=1&amp;num=2644155">立川市中央図書館</a></li><li><a href="https://www.lib.nerima.tokyo.jp/opw/OPW/OPWSRCHTYPE.CSP?DB=LIB&amp;FROMFLG=1&amp;BID=B14413939">練馬区立光が丘図書館</a></li><li><a href="https://www.lib.nerima.tokyo.jp/opw/OPW/OPWSRCHTYPE.CSP?DB=LIB&amp;FROMFLG=1&amp;BID=B14413939">練馬区立南田中図書館</a></li><li><a href="https://www.lib.nerima.tokyo.jp/opw/OPW/OPWSRCHTYPE.CSP?DB=LIB&amp;FROMFLG=1&amp;BID=B14413939">練馬区立大泉図書館</a></li><li><a href="https://www.library.toshima.tokyo.jp/bookdetail?ctg=1&amp;num=4037752">豊島区立上池袋図書館</a></li><li><a href="https://lib.kuwasawa.ac.jp/opac/opac_link/bibid/1000250376">東京造形大学 桑沢</a></li><li><a href="https://opac.lib.seijo.ac.jp/opac/opac_link/bibid/NE00197873">成城大学図書館</a></li><li><a href="https://sul.soka.ac.jp/scripts/mgwms32.dll?MGWLPN=CARIN&amp;wlapp=CARIN&amp;WEBOPAC=LINK&amp;OIS=4802513887">創価大学中央図書館</a></li><li><a href="https://tokyoseitoku-opac.limedio.ricoh.co.jp/opac/volume/348553">東京成徳大学・東京成徳短期大学図書館</a></li><li><a href="https://opac.lib.hosei.ac.jp/opac/opac_link/bibid/1400569524">法政大学小金井図書館</a></li><li><a href="https://opac.dl.itc.u-tokyo.ac.jp/opac/opac_openurl/?ncid=BD21779017">東京大学 工学部・工学系研究科</a></li><li><a href="https://opac.jissen.ac.jp/opac/opac_openurl/?ncid=BD21779017">実践女子大学 図書館</a></li><li><a href="https://opactmu.lib.tmu.ac.jp/iwjs0013opc/catdbl.do?pkey=BB02460965">東京都立大学図書館日野館</a></li><li><a href="https://library.shibaura-it.ac.jp/cgi-bin/search.cgi?ncid=BD21779017">芝浦工業大学 豊洲図書館</a></li><li><a href="https://libweb.wako.ac.jp/opac/opac_link/bibid/SS01175368">和光大学附属梅根記念図書・情報館</a></li></ul></div><div class="row"><h3 id="kanagawa"><a href="https://calil.jp/library/kanagawa/">神奈川県の図書館</a></h3><ul class="libs"><li><a href="https://www.library.city.zushi.lg.jp/bookdetail?ctg=1&amp;num=3140751">逗子市立図書館</a></li><li><a href="https://search.lib.keio.ac.jp/discovery/fulldisplay?docid=alma9927126868804034&amp;context=L&amp;vid=81SOKEI_KEIO:KEIO&amp;lang=ja&amp;search_scope=MyInstitution">慶應義塾大学日吉メディアセンター協生館図書室</a></li><li><a href="https://kgulibrary.kanto-gakuin.ac.jp/">関東学院大学 図書館 分館</a></li></ul></div><div class="row"><h3 id="niigata"><a href="https://calil.jp/library/niigata/">新潟県の図書館</a></h3><ul class="libs"><li><a href="https://ilisod004.apsel.jp/lib-sanjo/item-details?id=1339339">三条市立図書館</a></li><li><a href="https://opac.niigatacitylib.jp/winj/opac/switch-detail-iccap.do?bibid=1104552842">新潟市立中央図書館「ほんぽーと」</a></li><li><a href="https://opac.pref-lib.niigata.niigata.jp/winj/opac/switch-detail-iccap.do?bibid=1120811470">新潟県立図書館</a></li><li><a href="https://opac.lib.city.nagaoka.niigata.jp/winj/opac/switch-detail-iccap.do?bibid=1103794997">長岡市立互尊文庫</a><span class="state">（館内のみ）</span></li></ul></div><div class="row"><h3 id="toyama"><a href="https://calil.jp/library/toyama/">富山県の図書館</a></h3><ul class="libs"><li><a href="https://www.library.toyama.toyama.jp/wo/opc_srh/srh_detail?detail[sid]=1002624642">富山市立図書館</a></li><li><a href="https://lib2.lib.pref.toyama.jp/opac/WOpacTifTilListToTifTilDetailAction.do?tilcod=1000001206406">富山県立図書館</a></li></ul></div><div class="row"><h3 id="ishikawa"><a href="https://calil.jp/library/ishikawa/">石川県の図書館</a></h3><p class="none">所蔵はまだありません</p></div><div class="row"><h3 id="fukui"><a href="https://calil.jp/library/fukui/">福井県の図書館</a></h3><p class="none">所蔵はまだありません</p></div><div class="row"><h3 id="yamanashi"><a href="https://calil.jp/library/yamanashi/">山梨県の図書館</a></h3><ul class="libs"><li><a href="https://kai.library2.city.kai.yamanashi.jp/opac/item-details?id=834873">甲斐市立竜王図書館</a></li></ul></div><div class="row"><h3 id="nagano"><a href="https://calil.jp/library/nagano/">長野県の図書館</a></h3><ul class="libs"><li><a href="https://opac.lib.city.matsumoto.lg.jp/WebOpac/webopac/searchdetail.do?biblioid=11583138#v2">松本市中央図書館</a></li><li><a href="https://www.library.pref.nagano.jp/licsxp-opac/WOpacTifTilListToTifTilDetailAction.do?tilcod=1000001958350">県立長野図書館</a></li><li><a href="https://www.nanshin-lib.jp/WebOpac/webopac/searchdetail.do?biblioid=11621946#v2">飯田市立中央図書館</a></li></ul></div><div class="row"><h3 id="gifu"><a href="https://calil.jp/library/gifu/">岐阜県の図書館</a></h3><ul class="libs"><li><a href="https://www.kani-lib.jp/csp/opw/OPW/OPWSRCHTYPE.CSP?DB=LIB&amp;FROMFLG=1&amp;BID=B11447417">可児市立カニミライブ図書館</a></li><li><a href="https://iamas-lib.opac.jp/opac/Holding_list/search?rgtn=0227465">情報科学芸術大学院大学附属図書館</a></li></ul></div><div class="row"><h3 id="shizuoka"><a href="https://calil.jp/library/shizuoka/">静岡県の図書館</a></h3><ul class="libs"><li><a href="https://www.lib-city-hamamatsu.jp/licsxp-opac/WOpacTifTilListToTifTilDetailAction.do?tilcod=1000002321440">浜松市立中央図書館</a></li></ul></div><div class="row"><h3 id="aichi"><a href="https://calil.jp/library/aichi/">愛知県の図書館</a></h3><ul class="libs"><li><a href="https://opac.library.city.anjo.aichi.jp/opw/OPW/OPWSRCHTYPE.CSP?DB=LIB&amp;FROMFLG=1&amp;BID=B13547708">安城市図書情報館</a></li><li><a href="https://www.kasugai-lib.jp/toshow/asp/WwShousaiKen.aspx?FCode=2456591&amp;MODE=txtdetail">春日井市図書館</a></li><li><a href="https://lib.city-konan-aichi.jp/opw/OPW/OPWSRCHTYPE.CSP?DB=LIB&amp;FROMFLG=1&amp;BID=B12667447">江南市立図書館</a></li><li><a href="https://tosho.city.toyoake.lg.jp/csp/opw/OPW/OPWSRCHTYPE.CSP?DB=LIB&amp;FROMFLG=1&amp;BID=B10954622">豊明市立図書館</a></li><li><a href="https://www.library.toyota.aichi.jp/licsxp-opac/WOpacTifTilListToTifTilDetailAction.do?tilcod=1000002050331">豊田市中央図書館</a></li><li><a href="https://lis.daido-it.ac.jp/opac/volume/385518">大同大学図書館</a></li><li><a href="https://opac.aitech.ac.jp/iwjs0007opc/catdbl.do?pkey=BB00279318">愛知工業大学附属図書館</a></li></ul></div><div class="row"><h3 id="mie"><a href="https://calil.jp/library/mie/">三重県の図書館</a></h3><ul class="libs"><li><a href="https://ilisod011.apsel.jp/matsusaka/item-details?id=1911771">松阪市嬉野図書館</a></li></ul></div><div class="row"><h3 id="shiga"><a href="https://calil.jp/library/shiga/">滋賀県の図書館</a></h3><ul class="libs"><li><a href="https://library.town.toyosato.shiga.jp/WebOpac/webopac/searchdetail.do?biblioid=180843#v2">豊郷町立図書館</a></li><li><a href="https://www.iw.licsre-saas.jp/yasu/webopac/searchdetail.do?biblioid=499968#v2">野洲市野洲図書館</a></li></ul></div><div class="row"><h3 id="kyoto"><a href="https://calil.jp/library/kyoto/">京都府の図書館</a></h3><ul class="libs"><li><a href="https://runners.ritsumei.ac.jp/opac/opac_link/bibid/0000366864">立命館大学平井嘉一郎記念図書館</a></li></ul></div><div class="row"><h3 id="osaka"><a href="https://calil.jp/library/osaka/">大阪府の図書館</a></h3><ul class="libs"><li><a href="https://web-lib.city.yao.osaka.jp/WebOpac/webopac/searchdetail.do?biblioid=1534414#v2">八尾市立八尾図書館</a></li><li><a href="https://www.lib-sakai.jp/licsxp-opac/WOpacTifTilListToTifTilDetailAction.do?tilcod=1007001610259">堺市立中央図書館</a></li><li><a href="https://www.oml.city.osaka.lg.jp/licsxp-opac/WOpacTifTilListToTifTilDetailAction.do?tilcod=1002000166609">大阪市立中央図書館</a></li><li><a href="https://www.library.pref.osaka.jp/opw/OPW/OPWSRCHTYPE.CSP?DB=LIB&amp;FROMFLG=1&amp;BID=B17348683">大阪府立中央図書館</a></li><li><a href="https://webopac.city.minoh.osaka.jp/opw/OPW/OPWSRCHTYPE.CSP?DB=LIB&amp;FROMFLG=1&amp;BID=B13332510">箕面市立中央図書館</a></li><li><a href="https://www.lics-saas.nexs-service.jp/habikino/webopac/searchdetail.do?biblioid=534757#v2">羽曳野市立陵南の森図書館</a></li><li><a href="https://www.library.city.takatsuki.osaka.jp/opw/OPW/OPWSRCHTYPE.CSP?DB=LIB&amp;FROMFLG=1&amp;BID=B13653527">高槻市立中央図書館</a></li><li><a href="https://opac.lib.setsunan.ac.jp/iwjs0021op2/catdbl.do?pkey=BB50436797">大阪工業大学図書館大宮本館</a></li><li><a href="http://www2.osaka-ohtani.ac.jp/scripts/mgwms32.dll?MGWLPN=CARIN&amp;wlapp=CARIN&amp;WEBOPAC=LINK&amp;OIS=4802513887">大阪大谷大学図書館</a></li></ul></div><div class="row"><h3 id="hyogo"><a href="https://calil.jp/library/hyogo/">兵庫県の図書館</a></h3><ul class="libs"><li><a href="https://www.lics-saas.nexs-service.jp/tatsuno-city/webopac/searchdetail.do?biblioid=434040#v2">たつの市立新宮図書館</a></li><li><a href="https://www.ik.licsre-saas.jp/tambasasayama/webopac/searchdetail.do?biblioid=285743#v2">丹波篠山市立中央図書館</a></li><li><a href="https://www.iu.licsre-saas.jp/kakogawa/webopac/searchdetail.do?biblioid=11536966#v2">加古川ウェルネスパーク図書館</a></li><li><a href="https://www.lib.city.kobe.jp/winj/opac/switch-detail-iccap.do?bibid=1110583706">神戸市立中央図書館</a></li><li><a href="https://opac.kwansei.ac.jp/iwjs0001opc/catdbl.do?pkey=BW04418726">関西学院大学神戸三田キャンパス図書メディア館</a></li><li><a href="https://opac.kwansei.ac.jp/iwjs0001opc/catdbl.do?pkey=BW04418726">聖和短期大学図書館</a></li><li><a href="https://opac.kwansei.ac.jp/iwjs0001opc/catdbl.do?pkey=BW04418726">関西学院大学西宮上ケ原キャンパス図書館</a></li></ul></div><div class="row"><h3 id="nara"><a href="https://calil.jp/library/nara/">奈良県の図書館</a></h3><ul class="libs"><li><a href="https://library.city.katsuragi.nara.jp/opw/OPW/OPWSRCHTYPE.CSP?DB=LIB&amp;FROMFLG=1&amp;BID=B10327984">葛城市立新庄図書館</a></li></ul></div><div class="row"><h3 id="wakayama"><a href="https://calil.jp/library/wakayama/">和歌山県の図書館</a></h3><p class="none">所蔵はまだありません</p></div><div class="row"><h3 id="tottori"><a href="https://calil.jp/library/tottori/">鳥取県の図書館</a></h3><p class="none">所蔵はまだありません</p></div><div class="row"><h3 id="shimane"><a href="https://calil.jp/library/shimane/">島根県の図書館</a></h3><p class="none">所蔵はまだありません</p></div><div class="row"><h3 id="okayama"><a href="https://calil.jp/library/okayama/">岡山県の図書館</a></h3><ul class="libs"><li><a href="https://lib.kurashiki-oky.ed.jp/licsxp-opac/WOpacTifTilListToTifTilDetailAction.do?tilcod=1000101395342">倉敷市立玉島図書館</a></li></ul></div><div class="row"><h3 id="hiroshima"><a href="https://calil.jp/library/hiroshima/">広島県の図書館</a></h3><ul class="libs"><li><a href="https://www.tosho.city.fukuyama.hiroshima.jp/toshow/asp/WwShousaiKen.aspx?FCode=2862346&amp;MODE=txtdetail">福山市中央図書館</a></li><li><a href="https://opac.hue.ac.jp/opac/search?target=local&amp;searchmode=complex&amp;s_ncid=BD21779017">広島経済大学 図書館</a></li></ul></div><div class="row"><h3 id="yamaguchi"><a href="https://calil.jp/library/yamaguchi/">山口県の図書館</a></h3><p class="none">所蔵はまだありません</p></div><div class="row"><h3 id="tokushima"><a href="https://calil.jp/library/tokushima/">徳島県の図書館</a></h3><p class="none">所蔵はまだありません</p></div><div class="row"><h3 id="kagawa"><a href="https://calil.jp/library/kagawa/">香川県の図書館</a></h3><ul class="libs"><li><a href="https://www.library.pref.kagawa.lg.jp/winj/opac/switch-detail-iccap.do?bibid=1130728498">香川県立図書館</a></li></ul></div><div class="row"><h3 id="ehime"><a href="https://calil.jp/library/ehime/">愛媛県の図書館</a></h3><p class="none">所蔵はまだありません</p></div><div class="row"><h3 id="kochi"><a href="https://calil.jp/library/kochi/">高知県の図書館</a></h3><ul class="libs"><li><a href="https://opac.library.kochi.jp/winj/opac/switch-detail-iccap.do?bibid=1120983023">オーテピア高知図書館（高知県立図書館・高知市民図書館本館）</a></li></ul></div><div class="row"><h3 id="fukuoka"><a href="https://calil.jp/library/fukuoka/">福岡県の図書館</a></h3><ul class="libs"><li><a href="https://www.kama-library.jp/WebOpac/webopac/searchdetail.do?biblioid=701999#v2">嘉麻市立嘉穂図書館</a></li><li><a href="https://webopac.iizuka-library.jp/WebOpac/webopac/searchdetail.do?biblioid=777416#v2">飯塚市立飯塚図書館</a></li></ul></div><div class="row"><h3 id="saga"><a href="https://calil.jp/library/saga/">佐賀県の図書館</a></h3><ul class="libs"><li><a href="https://www2.tosyo-saga.jp/kentosyo2/opac/switch-detail-iccap.do?bibid=1102785797">佐賀県立図書館</a></li><li><a href="https://library.tosucity.net/wo/opc_srh/srh_detail?detail[sid]=1000813089">鳥栖市立図書館</a></li></ul></div><div class="row"><h3 id="nagasaki"><a href="https://calil.jp/library/nagasaki/">長崎県の図書館</a></h3><ul class="libs"><li><a href="https://www.library.city.sasebo.nagasaki.jp/opw/OPW/OPWSRCHTYPE.CSP?DB=LIB&amp;FROMFLG=1&amp;BID=B13704631">佐世保市立図書館</a></li></ul></div><div class="row"><h3 id="kumamoto"><a href="https://calil.jp/library/kumamoto/">熊本県の図書館</a></h3><p class="none">所蔵はまだありません</p></div><div class="row"><h3 id="oita"><a href="https://calil.jp/library/oita/">大分県の図書館</a></h3><ul class="libs"><li><a href="https://library.pref.oita.jp/winj/opac/switch-detail-iccap.do?bibid=1110751762">大分県立図書館</a></li></ul></div><div class="row"><h3 id="miyazaki"><a href="https://calil.jp/library/miyazaki/">宮崎県の図書館</a></h3><p class="none">所蔵はまだありません</p></div><div class="row"><h3 id="kagoshima"><a href="https://calil.jp/library/kagoshima/">鹿児島県の図書館</a></h3><p class="none">所蔵はまだありません</p></div><div class="row"><h3 id="okinawa"><a href="https://calil.jp/library/okinawa/">沖縄県の図書館</a></h3><p class="none">所蔵はまだありません</p></div>
+</div>
+
+</main>
+
+
+<footer>
+<h2>補足</h2>
+<p>このページは、本書の日本語版解説を書いた伊原力也が作っています。</p>
+<p>データ出典: カーリル図書館API／CiNii Books／国立国会図書館サーチ。2026年12月21日時点の情報です。図書館の蔵書は日々変わるため、実際の所蔵状況は各図書館でご確認ください。</p>
+</footer>
+</div>
+</div>
+</body>
+</html>
