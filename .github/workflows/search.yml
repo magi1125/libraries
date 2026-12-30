@@ -1,0 +1,76 @@
+name: 図書館の検索と公開
+
+# 木曜から日曜に検索し、月曜の朝に集計して公開する。時刻は日本時間。
+# 必要なのは週に約42回。遅れたり飛んだりする分を見込んで、多めに予定している。
+#
+# このリポジトリは公開なので、実行の記録は誰でも読める。プログラムは非公開の
+# library-holdings にあり、表に出す行は、そちらの cloud_run.sh が選んでいる。
+# 鍵を使うので、pull_request など、ほかの人が起動できるきっかけは足さないこと。
+on:
+  schedule:
+    - cron: "23 * * * 4-6"        # 木・金・土は毎時
+      timezone: "Asia/Tokyo"
+    - cron: "23 */3 * * 0"        # 日曜は3時間ごと
+      timezone: "Asia/Tokyo"
+    - cron: "23 5-20/3 * * 1"     # 月曜は集計と公開
+      timezone: "Asia/Tokyo"
+    - cron: "23 5 * * 2"          # 月曜に終わらなかったときの予備
+      timezone: "Asia/Tokyo"
+  workflow_dispatch:
+    inputs:
+      force_publish:
+        description: "減っていても公開する（減った館を確かめてから選ぶ）"
+        type: boolean
+        default: false
+
+# 書き込みは、それぞれのリポジトリ専用の鍵で行う
+permissions:
+  contents: read
+
+# 同時に2つ動かさない。件数の記録と途中の状態を壊さないため
+concurrency:
+  group: library-search
+  cancel-in-progress: false
+
+env:
+  TZ: Asia/Tokyo
+  CLOUD_SEARCH: "1"
+  FORCE_PUBLISH: ${{ inputs.force_publish && '1' || '' }}
+
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20           # cloud_scan.py の JOB_SECONDS と合わせる
+    steps:
+      - name: 検索のプログラムを取り出す
+        uses: actions/checkout@v5
+        with:
+          repository: magi1125/library-holdings
+          ref: main
+          ssh-key: ${{ secrets.HOLDINGS_DEPLOY_KEY }}
+          fetch-depth: 50
+          path: holdings
+      - name: 検索を進める
+        id: scan
+        env:
+          CALIL_APPKEY: ${{ secrets.CALIL_APPKEY }}
+        run: bash holdings/cloud_run.sh scan
+
+      # GITHUB_TOKEN で送ると GitHub Pages が更新されないので、専用の鍵を使う
+      - name: 公開用のページを取り出す
+        if: steps.scan.outputs.publish == 'true'
+        uses: actions/checkout@v5
+        with:
+          ref: main
+          ssh-key: ${{ secrets.LIBRARIES_DEPLOY_KEY }}
+          path: site
+      - uses: actions/setup-python@v6
+        if: steps.scan.outputs.publish == 'true'
+        with:
+          python-version: "3.13"
+      - name: 集計して公開する
+        if: steps.scan.outputs.publish == 'true'
+        run: |
+          mkdir -p "$HOME/projects"
+          ln -s "$PWD/site" "$HOME/projects/libraries"
+          bash holdings/cloud_run.sh publish
